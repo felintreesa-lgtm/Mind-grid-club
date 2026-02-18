@@ -1,0 +1,923 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Mind Grid Club</title>
+    <style>
+        /* Reset */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+
+        body {
+            background-color: #f2f2f2;
+        }
+
+        /* Top Section */
+        .top-section {
+            background-color: #aebec6;
+            padding: 60px 80px;
+        }
+
+        .top-section h1 {
+            font-size: 60px;
+            color: #1f1f1f;
+            letter-spacing: 3px;
+        }
+
+        /* Navigation Bar */
+        .navbar {
+            background-color: #1f1f1f;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 15px 80px;
+        }
+
+        .logo {
+            color: white;
+            font-weight: bold;
+        }
+
+        .nav-links a {
+            text-decoration: none;
+            color: white;
+            padding: 12px 20px;
+            display: inline-block;
+        }
+
+        .nav-links a:hover {
+            background-color: #ff6b57;
+        }
+
+        .active {
+            background-color: #ff6b57;
+        }
+
+        /* Content Section */
+        .content {
+            display: flex;
+            padding: 60px 80px;
+            gap: 40px;
+        }
+
+        .left-content {
+            flex: 1;
+        }
+
+        .left-content h2 {
+            margin-bottom: 20px;
+            color: #333;
+        }
+
+        .left-content p {
+            margin-bottom: 10px;
+            color: #555;
+        }
+
+        .right-content {
+            flex: 1;
+            background-color: #aebec6;
+            height: 250px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-size: 20px;
+        }
+
+        /* Footer */
+        .footer {
+            background-color: #1f1f1f;
+            color: white;
+            text-align: center;
+            padding: 20px;
+            margin-top: 40px;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Top Section -->
+    <div class="top-section">
+        <h1>MIND GRID CLUB</h1>
+    </div>
+
+    <!-- Navigation -->
+    <div class="navbar">
+        <div class="logo">TITLE / SITE NAME</div>
+        <div class="nav-links">
+            <a href="#" class="active">HOME</a>
+            <a href="#">TASKS</a>
+            <a href="#">PROJECTS</a>
+            <a href="#">FUNDING</a>
+            <a href="#">TIMETABLE</a>
+            <a href="#">QURIES</a>
+        </div>
+    </div>
+
+    <!-- Content -->
+    <div class="content">
+        <div class="left-content">
+            <h2>Welcome to Mind Grid Club</h2>
+            <p>We focus on educational growth, coding skills, project development, and communication excellence.</p>
+            <p>✔ Daily coding challenges</p>
+            <p>✔ Team projects</p>
+            <p>✔ Communication practice</p>
+            <p>✔ Reward points system</p>
+        </div>
+
+        <div class="right-content">
+            Image / Project Preview Area
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <div class="footer">
+         Learn • Build • Lead
+    </div>
+
+</body>
+</html>
+
+<!DOCTYPE html>
+<html>
+<head>
+<title>Mind Grid Club – Dashboard</title>
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body{
+    background:#f2f2f2;
+}
+
+/* Top Section */
+.top-section{
+    background:#aebec6;
+    padding:40px 80px;
+}
+
+.top-section h1{
+    font-size:50px;
+    letter-spacing:3px;
+    color:#1f1f1f;
+}
+
+/* Navbar */
+.navbar{
+    background:#1f1f1f;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:15px 80px;
+}
+
+.logo{
+    color:white;
+    font-weight:bold;
+}
+
+.nav-links a{
+    color:white;
+    text-decoration:none;
+    padding:10px 18px;
+}
+
+.nav-links a:hover,
+.active{
+    background:#ff6b57;
+}
+
+/* Dashboard Header */
+.dashboard-header{
+    display:flex;
+    justify-content:space-between;
+    padding:40px 80px;
+}
+
+.progress-box p{
+    margin-bottom:8px;
+}
+
+.progress-bar{
+    width:220px;
+    height:8px;
+    background:#ddd;
+    border-radius:10px;
+}
+
+.progress-fill{
+    width:50%;
+    height:100%;
+    background:#ff6b57;
+}
+
+.user{
+    font-weight:bold;
+    color:#1f1f1f;
+}
+
+/* Cards */
+.cards{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:30px;
+    padding:0 80px 40px;
+}
+
+.card{
+    background:#aebec6;
+    padding:25px;
+    border-radius:12px;
+    height:140px;
+    position:relative;
+}
+
+.card h3{
+    color:#1f1f1f;
+    font-size:18px;
+}
+
+.card .dots{
+    position:absolute;
+    bottom:20px;
+    right:20px;
+}
+
+.card .dot{
+    height:12px;
+    width:12px;
+    background:#1f1f1f;
+    border-radius:50%;
+    display:inline-block;
+}
+
+/* Tasks Section */
+.tasks{
+    background:white;
+    margin:0 80px;
+    padding:30px;
+    border-radius:12px;
+}
+
+.tasks h2{
+    margin-bottom:20px;
+    color:#1f1f1f;
+}
+
+.task{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:15px 0;
+    border-bottom:1px solid #ddd;
+}
+
+.task:last-child{
+    border-bottom:none;
+}
+
+.task-left{
+    display:flex;
+    gap:15px;
+    align-items:center;
+}
+
+.task-number{
+    height:40px;
+    width:40px;
+    background:#ff6b57;
+    color:white;
+    border-radius:8px;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    font-weight:bold;
+}
+
+.task-text h4{
+    font-size:15px;
+}
+
+.task-text p{
+    font-size:13px;
+    color:#555;
+}
+
+/* Footer */
+.footer{
+    background:#1f1f1f;
+    color:white;
+    text-align:center;
+    padding:20px;
+    margin-top:40px;
+}
+</style>
+</head>
+
+<body>
+
+<!-- Top -->
+<div class="top-section">
+    <h1>MIND GRID CLUB</h1>
+</div>
+
+<!-- Navbar -->
+<div class="navbar">
+    <div class="logo">MindGrid</div>
+    <div class="nav-links">
+        <a class="active">DAILY TASKS</a>
+        <a>PROJECTS</a>
+        <a>FUNDING</a>
+        <a>TIMETABLE</a>
+        <a>QUERIES</a>
+    </div>
+</div>
+
+<!-- Dashboard Header -->
+<div class="dashboard-header">
+    <div class="progress-box">
+        <p>50% Tasks Completed</p>
+        <div class="progress-bar">
+            <div class="progress-fill"></div>
+        </div>
+    </div>
+    <div class="user">
+        Good Morning,<br>Club Member
+    </div>
+</div>
+
+<!-- Cards -->
+<div class="cards">
+    <div class="card">
+        <h3>C<br>Programming</h3>
+        <div class="dots">
+            <span class="dot"></span>
+            <span class="dot"></span>
+            <span class="dot"></span>
+        </div>
+    </div>
+
+    <div class="card">
+        <h3>Java Keyword<br>Details</h3>
+        <div class="dots">
+            <span class="dot"></span>
+            <span class="dot"></span>
+            <span class="dot"></span>
+        </div>
+    </div>
+
+    <div class="card">
+        <h3><br>MindGrid structure</h3>
+        <div class="dots">
+            <span class="dot"></span>
+            <span class="dot"></span>
+            <span class="dot"></span>
+        </div>
+    </div>
+</div>
+
+<!-- Tasks -->
+<div class="tasks">
+    <h2>Recent Tasks</h2>
+
+    <div class="task">
+        <div class="task-left">
+            <div class="task-number">1</div>
+            <div class="task-text">
+                <h4>Task One</h4>
+                <p>Daily routine timetable</p>
+            </div>
+        </div>
+    </div>
+
+    <div class="task">
+        <div class="task-left">
+            <div class="task-number">2</div>
+            <div class="task-text">
+                <h4>Task Two</h4>
+                <p>Personal SWOC/SWOT Analysis</p>
+            </div>
+        </div>
+    </div>
+
+    <div class="task">
+        <div class="task-left">
+            <div class="task-number">3</div>
+            <div class="task-text">
+                <h4>Task Three</h4>
+                <p>See and learn</p>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Footer -->
+<div class="footer">
+    © 2026 Mind Grid Club | Learn • Build • Lead
+</div>
+
+</body>
+</html>
+
+
+<!DOCTYPE html>
+<html>
+<head>
+<title>Mind Grid Club – Funding</title>
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body{
+    background:#f2f2f2;
+}
+
+/* Top Section */
+.top-section{
+    background:#aebec6;
+    padding:40px 80px;
+}
+
+.top-section h1{
+    font-size:50px;
+    letter-spacing:3px;
+    color:#1f1f1f;
+}
+
+/* Navbar */
+.navbar{
+    background:#1f1f1f;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:15px 80px;
+}
+
+.logo{
+    color:white;
+    font-weight:bold;
+}
+
+.nav-links a{
+    color:white;
+    text-decoration:none;
+    padding:10px 18px;
+}
+
+.nav-links a:hover,
+.active{
+    background:#ff6b57;
+}
+
+/* Funding Summary */
+.summary{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    background:white;
+    margin:40px 80px;
+    padding:30px;
+    border-radius:12px;
+}
+
+.summary h2{
+    color:#1f1f1f;
+}
+
+.amount{
+    font-size:32px;
+    font-weight:bold;
+    color:#ff6b57;
+}
+
+/* Funding Cards */
+.funding-cards{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:30px;
+    padding:0 80px;
+}
+
+.fund-card{
+    background:#aebec6;
+    padding:25px;
+    border-radius:12px;
+}
+
+.fund-card h3{
+    color:#1f1f1f;
+    margin-bottom:10px;
+}
+
+.fund-card p{
+    color:#333;
+    margin-bottom:20px;
+}
+
+.fund-card button{
+    background:#ff6b57;
+    border:none;
+    padding:10px 20px;
+    color:white;
+    font-weight:bold;
+    cursor:pointer;
+    border-radius:6px;
+}
+
+.fund-card button:hover{
+    background:#e55b49;
+}
+
+/* Payment Section */
+.payment{
+    background:white;
+    margin:40px 80px;
+    padding:30px;
+    border-radius:12px;
+}
+
+.payment h2{
+    margin-bottom:20px;
+}
+
+.payment input{
+    width:100%;
+    padding:12px;
+    margin-bottom:15px;
+    border:1px solid #ccc;
+    border-radius:6px;
+}
+
+.payment button{
+    background:#1f1f1f;
+    color:white;
+    padding:12px 25px;
+    border:none;
+    border-radius:6px;
+    font-size:16px;
+    cursor:pointer;
+}
+
+.payment button:hover{
+    background:#ff6b57;
+}
+
+/* Footer */
+.footer{
+    background:#1f1f1f;
+    color:white;
+    text-align:center;
+    padding:20px;
+    margin-top:40px;
+}
+</style>
+</head>
+
+<body>
+
+<!-- Top -->
+<div class="top-section">
+    <h1>MIND GRID CLUB</h1>
+</div>
+
+<!-- Navbar -->
+<div class="navbar">
+    <div class="logo">MindGrid</div>
+    <div class="nav-links">
+        <a>HOME</a>
+        <a>DAILY TASKS</a>
+        <a>PROJECTS</a>
+        <a>TIME TABLE</a>
+        <a class="active">FUNDING</a>
+        <a>QUERIES</a>
+    </div>
+</div>
+
+<!-- Summary -->
+<div class="summary">
+    <div>
+        <h2>Total Club Fund</h2>
+        <p>Collected from members and sponsors</p>
+    </div>
+    <div class="amount">₹ 800</div>
+</div>
+
+<!-- Funding Purpose Cards -->
+<div class="funding-cards">
+    <div class="fund-card">
+        <h3>Project Development</h3>
+        <p>Support student projects, tools, and resources.</p>
+        <button>Contribute</button>
+    </div>
+
+    <div class="fund-card">
+        <h3>Workshops & Events</h3>
+        <p>Fund technical workshops and guest sessions.</p>
+        <button>Contribute</button>
+    </div>
+
+    <div class="fund-card">
+        <h3>Club Infrastructure</h3>
+        <p>Maintain software, hosting, and club materials.</p>
+        <button>Contribute</button>
+    </div>
+</div>
+
+<!-- Payment Section -->
+<div class="payment">
+    <h2>Make a Contribution</h2>
+    <input type="text" placeholder="Your Name">
+    <input type="number" placeholder="Amount (₹)">
+    <input type="text" placeholder="UPI / Card / Reference ID">
+    <button>Pay Now</button>
+</div>
+
+<!-- Footer -->
+<div class="footer">
+    © 2026 Mind Grid Club | Learn • Build • Lead
+</div>
+
+</body>
+</html>
+
+<!DOCTYPE html>
+<html>
+<head>
+<title>QUERY PAGE</title>
+
+<style>
+/* Body Style */
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #ffffff;
+}
+
+/* Top Header */
+.header {
+    background-color: #b7c9cf;   /* light blue */
+    padding: 20px 50px;
+}
+
+.header h1 {
+    color: black;
+    font-size: 32px;
+    font-weight: bold;
+}
+
+/* Navigation Bar */
+.navbar {
+    background-color: #1e1e1e;   /* black */
+    padding: 10px 50px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.navbar a {
+    color: white;
+    text-decoration: none;
+    margin: 0 10px;
+    font-size: 14px;
+}
+
+.navbar a:hover {
+    color: orange;
+}
+
+.home-btn {
+    background-color: #ff6b4a;  /* orange */
+    padding: 5px 12px;
+    border-radius: 3px;
+}
+
+/* Query Form Box */
+.container {
+    width: 40%;
+    margin: 40px auto;
+    background-color: #ffffff;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0px 0px 10px gray;
+}
+
+h2 {
+    text-align: center;
+    color: black;
+}
+
+/* Input Fields */
+input, textarea {
+    width: 100%;
+    padding: 10px;
+    margin: 8px 0;
+    border-radius: 5px;
+    border: 1px solid gray;
+}
+
+/* Submit Button */
+button {
+    background-color: #ff6b4a; /* orange button */
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+button:hover {
+    background-color: #e85c3f;
+}
+</style>
+
+</head>
+<body>
+
+<!-- Header -->
+<div class="header">
+    <h1>MIND GRID CLUB</h1>
+</div>
+
+<!-- Navigation Bar -->
+<div class="navbar">
+    <div style="color:white;">TITLE / SITE NAME</div>
+    <div>
+        <a class="home-btn" href="#">HOME</a>
+        <a href="#">ABOUT</a>
+        <a href="#">PROJECTS</a>
+        <a href="#">TASKS</a>
+        <a href="#">CONTACT</a>
+    </div>
+</div>
+
+<!-- Query Form -->
+<div class="container">
+    <h2>Mind Grid Club Query Form</h2>
+
+    <form>
+        <label>Name:</label>
+        <input type="text" placeholder="Enter your name">
+
+        <label>Email:</label>
+        <input type="email" placeholder="Enter your email">
+
+        <label>Department:</label>
+        <input type="text" placeholder="Enter your department">
+
+        <label>Your Query:</label>
+        <textarea rows="5" placeholder="Type your query here..."></textarea>
+
+        <button type="submit">Submit Query</button>
+    </form>
+</div>
+
+</body>
+</html>
+
+<!DOCTYPE html>
+<html>
+<head>
+<title>QUERY PAGE</title>
+
+<style>
+/* Body Style */
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #ffffff;
+}
+
+/* Top Header */
+.header {
+    background-color: #b7c9cf;   /* light blue */
+    padding: 20px 50px;
+}
+
+.header h1 {
+    color: black;
+    font-size: 32px;
+    font-weight: bold;
+}
+
+/* Navigation Bar */
+.navbar {
+    background-color: #1e1e1e;   /* black */
+    padding: 10px 50px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.navbar a {
+    color: white;
+    text-decoration: none;
+    margin: 0 10px;
+    font-size: 14px;
+}
+
+.navbar a:hover {
+    color: orange;
+}
+
+.home-btn {
+    background-color: #ff6b4a;  /* orange */
+    padding: 5px 12px;
+    border-radius: 3px;
+}
+
+/* Query Form Box */
+.container {
+    width: 40%;
+    margin: 40px auto;
+    background-color: #ffffff;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0px 0px 10px gray;
+}
+
+h2 {
+    text-align: center;
+    color: black;
+}
+
+/* Input Fields */
+input, textarea {
+    width: 100%;
+    padding: 10px;
+    margin: 8px 0;
+    border-radius: 5px;
+    border: 1px solid gray;
+}
+
+/* Submit Button */
+button {
+    background-color: #ff6b4a; /* orange button */
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+button:hover {
+    background-color: #e85c3f;
+}
+</style>
+
+</head>
+<body>
+
+<!-- Header -->
+<div class="header">
+    <h1>MIND GRID CLUB</h1>
+</div>
+
+<!-- Navigation Bar -->
+<div class="navbar">
+    <div style="color:white;">TITLE / SITE NAME</div>
+    <div>
+        <a class="home-btn" href="#">HOME</a>
+        <a href="#">ABOUT</a>
+        <a href="#">PROJECTS</a>
+        <a href="#">TASKS</a>
+        <a href="#">CONTACT</a>
+    </div>
+</div>
+
+<!-- Query Form -->
+<div class="container">
+    <h2>Mind Grid Club Query Form</h2>
+
+    <form>
+        <label>Name:</label>
+        <input type="text" placeholder="Enter your name">
+
+        <label>Email:</label>
+        <input type="email" placeholder="Enter your email">
+
+        <label>Department:</label>
+        <input type="text" placeholder="Enter your department">
+
+        <label>Your Query:</label>
+        <textarea rows="5" placeholder="Type your query here..."></textarea>
+
+        <button type="submit">Submit Query</button>
+    </form>
+</div>
+
+</body>
+</html>
